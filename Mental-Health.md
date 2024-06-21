@@ -1,7 +1,10 @@
 ## Everyone not `Infolife` (EGR being the therapist)
 
 - see pg. 223 mostly. 
-- **Don't forget adding -10 per `Trauma`** (both client and therapist cummulatively, and per `Wound` for therapist [`Wounds` being handled by `ep2e` `System` UI])
+- **Don't forget adding -10 per `Trauma` and `Disorder`** (`Trauma` both client and therapist cummulatively, and per `Wound` for therapist [`Wounds` being handled by `ep2e` `System` UI], `Disorder` for client)
+- `Success` heals `1d6 Stress` (has to be 0 before dealing with `Trauma` or `Disorder`)
+- `Critical Failure` would cause a `Disorder` (but cannot happen as both EGR and Ada have `Pool` to prevent it)
+- times below are for `Stress`. `Trauma` baseline is 8h, `Disorder` 40h, the `Test Target` remains as given.
 
 ### Accelerated Time
 
