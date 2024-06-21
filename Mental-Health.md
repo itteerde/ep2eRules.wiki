@@ -54,7 +54,7 @@
 - `Accelerated Time`: -20
 - `Infolife`: -20
 
-=> `Medicine: Psychosurgery` `Target` up to 50 (75% `Success`), `Pool` from `Exceptional Muse` against `Critical Failure` and `Failure`, 2.5 minutes, once every *subjective day* (24 minutes if staying in)
+=> `Medicine: Psychosurgery` `Target` up to 50 (75% `Success`), `Pool` from [Exceptional Muse](https://eclipsephase.github.io/en/SUPP/02-CO/04/07-new-ego-traits.html?highlight=Exceptional%20Muse#exceptional-muse) against `Critical Failure` and `Failure`, 2.5 minutes, once every *subjective day* (24 minutes if staying in)
 
 ### No Server
 
@@ -63,4 +63,4 @@
 - `Taking Time`: +60
 - `Infolife`: -20
 
-=> `Medicine: Psychosurgery` `Target` up to 70, `Pool` from `Exceptional Muse` against `Critical Failure`, 2.5 hourse spread over three days
+=> `Medicine: Psychosurgery` `Target` up to 70, `Pool` from [Exceptional Muse](https://eclipsephase.github.io/en/SUPP/02-CO/04/07-new-ego-traits.html?highlight=Exceptional%20Muse#exceptional-muse) against `Critical Failure`, 2.5 hourse spread over three days
