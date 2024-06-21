@@ -20,6 +20,27 @@
 
 => `Medicine: Psychosurgery` `Target` up to 90 (99% `Success`), `Pool` against `Critical Failure` and `Failure`, 2 hourse spread over two days
 
+## SysRig (EGR being the therapist)
+
+### Accelerated Time
+
+- `Medicine: Psychosurgery`: 50
+- -10 per `Trauma`
+- `Taking Time`: +60
+- `Accelerated Time`: -20
+- `Infolife`: -20
+
+=> `Medicine: Psychosurgery` `Target` up to 70 (91% `Success`), `Pool` against `Critical Failure` and `Failure`, 2.5 minutes, once every *subjective day* (24 minutes if staying in)
+
+### No Server
+
+- `Medicine: Psychosurgery`: 50
+- -10 per `Trauma`
+- `Taking Time`: +40
+- `Infolife`: -20
+
+=> `Medicine: Psychosurgery` `Target` up to 70 (99% `Success`), `Pool` against `Critical Failure` and `Failure`, 2 hourse spread over two days
+
 ## Ada (EGR)
 
 ### Accelerated Time
