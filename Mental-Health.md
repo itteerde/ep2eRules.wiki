@@ -5,6 +5,7 @@
 - `Success` heals `1d6 Stress` (has to be 0 before dealing with `Trauma` or `Disorder`)
 - `Critical Failure` would cause a `Disorder` (but cannot happen as both EGR and Ada have `Pool` to prevent it)
 - times below are for [Stress](https://eclipsephase.github.io/en/12/18-mental-health.html). [Trauma](https://eclipsephase.github.io/en/12/18-mental-health.html) baseline is 8h, [Disorder](https://eclipsephase.github.io/en/12/20-disorders.html) 40h per one. The `Test Target` remains as given.
+- [Infolife](https://eclipsephase.github.io/en/04/04-step-1-background.html?highlight=Infolife#infolife) is indeed about the origin story, not being uploaded from biology, but having emerged or being created as [AGI](https://eclipsephase.github.io/en/13/07-ais-and-muses.html?highlight=AGI#agis).
 
 ### Accelerated Time
 
