@@ -1,6 +1,7 @@
 ## Mental Health
 
-see pg. 223 mostly. **Don't forget adding -10 per `Trauma`** (both client and therapist cummulatively, and per `Wound` for therapist)
+- see pg. 223 mostly. 
+- **Don't forget adding -10 per `Trauma`** (both client and therapist cummulatively, and per `Wound` for therapist)
 
 ### Accelerated Time
 
