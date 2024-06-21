@@ -1,6 +1,6 @@
 ## Everyone not `Infolife` (EGR being the therapist)
 
-- see pg. 223 mostly. 
+- see [pg. 223](https://eclipsephase.github.io/en/12/19-mental-healing-and-psychosurgery.html) mostly. 
 - **Don't forget adding -10 per `Trauma` and `Disorder`** (`Trauma` both client and therapist cummulatively, and per `Wound` for therapist [`Wounds` being handled by `ep2e` `System` UI], `Disorder` for client)
 - `Success` heals `1d6 Stress` (has to be 0 before dealing with `Trauma` or `Disorder`)
 - `Critical Failure` would cause a `Disorder` (but cannot happen as both EGR and Ada have `Pool` to prevent it)
