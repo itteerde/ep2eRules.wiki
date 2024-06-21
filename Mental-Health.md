@@ -1,7 +1,7 @@
 ## Everyone not `Infolife` (EGR being the therapist)
 
 - see pg. 223 mostly. 
-- **Don't forget adding -10 per `Trauma`** (both client and therapist cummulatively, and per `Wound` for therapist)
+- **Don't forget adding -10 per `Trauma`** (both client and therapist cummulatively, and per `Wound` for therapist [`Wounds` being handled by `ep2e` `System` UI])
 
 ### Accelerated Time
 
