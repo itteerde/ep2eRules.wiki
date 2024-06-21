@@ -1,1 +1,1 @@
-Welcome to the ep2eRules wiki!
+- [Mental Health](https://github.com/itteerde/ep2eRules/wiki/Mental-Health)
