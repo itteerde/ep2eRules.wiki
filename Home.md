@@ -1,1 +1,2 @@
+- [Hacking](https://github.com/itteerde/ep2eRules/wiki/Hacking)
 - [Mental Health](https://github.com/itteerde/ep2eRules/wiki/Mental-Health)
