@@ -1,3 +1,3 @@
-- [Mind Hacking](https://github.com/itteerde/ep2eRules/wiki/Mind-Hacking)
 - [Hacking](https://github.com/itteerde/ep2eRules/wiki/Hacking)
 - [Mental Health](https://github.com/itteerde/ep2eRules/wiki/Mental-Health)
+- [Mind Hacking](https://github.com/itteerde/ep2eRules/wiki/Mind-Hacking)
